@@ -1022,7 +1022,6 @@ body {
     min-width: auto;
     padding: 0.5rem 1rem;
     font-size: 1rem;
-    max-width: 100%;
   }
   .menu__list {
     column-gap: 1.5rem;
@@ -1043,6 +1042,11 @@ body {
     left: -8%;
     top: 0rem;
     bottom: auto;
+  }
+  .about__column {
+    max-width: 16.25rem;
+    width: 100%;
+    margin: 0 auto;
   }
   .features__decor--1 {
     max-width: 26.25rem;
